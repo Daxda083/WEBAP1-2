@@ -1,1 +1,3 @@
 TODO: What happens if the file does not exist?
+//Errors appear.jquery-4.0.0.min.js:2
+// GET http://localhost:8080/WEBAP1_Exercises/Exercises/ch02/ex_02/hello.txt 404 (Not Found)

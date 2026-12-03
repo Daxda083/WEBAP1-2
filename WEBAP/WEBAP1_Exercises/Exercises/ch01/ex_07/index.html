@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Exercise 1.7</title>
@@ -8,18 +9,15 @@
     <script>
         // TODO: rewrite the following plain JavaScript code with jQuery
 
-        $(document).ready(function()
-        {
-            $("#setTitle").on("click", function()
-            {
+        $(document).ready(function () {
+            $("#setTitle").on("click", function () {
                 let text = $("#newTitle").val();
-               $("#title").textContent = text;
-               $("#newTitle").val("");
+                $("#title").textContent = text;
+                $("#newTitle").val("");
             });
 
-            $("#toggleTheme").on("click", function()
-            {
-               $("body").toggleClass("dark");
+            $("#toggleTheme").on("click", function () {
+                $("body").toggleClass("dark");
             });
 
             let box = $("#colorBox");
@@ -27,32 +25,28 @@
                 box.css("backgroundColor", "orange");
             }, function () { box.css("backgroundColor", "") });
 
-           $("#plus").on("click", function()
-            {
+            $("#plus").on("click", function () {
                 let counter = parseInt($("#counter").text());
                 console.log(counter)
-                $("#counter").html(counter +1);
+                $("#counter").html(counter + 1);
             });
 
-            $("size").on("change", function()
-            {
+            $("#size").on("change", function () {
                 $("sample").style.fontSize = this.value;
             });
 
-            $("show").on("change", function()
-            {
-                if (this.checked)
-                {
+            $("show").on("change", function () {
+                if (this.checked) {
                     $("secret").show();
                 }
-                else
-                {
+                else {
                     $("secret").hide();
                 }
             });
         });
     </script>
 </head>
+
 <body>
     <h2 id="title">Exercise 1.7 – From JavaScript to jQuery</h2>
 
@@ -81,4 +75,5 @@
     <p><label><input type="checkbox" id="show"> Show the secret</label></p>
     <p id="secret" style="display: none">jQuery is just JavaScript!</p>
 </body>
+
 </html>

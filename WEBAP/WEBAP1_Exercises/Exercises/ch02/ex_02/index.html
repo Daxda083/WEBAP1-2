@@ -8,6 +8,10 @@
     <script>
         $(document).ready(function()
         {
+               $("#load").on("click", function(){
+                let showfile =$("#file").val()
+                $("#output").load(showfile + ".txt");
+            });
             // TODO: #load: read the file name with val() and load <name>.txt into #output
         });
     </script>
